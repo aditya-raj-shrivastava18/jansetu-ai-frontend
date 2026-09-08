@@ -10,7 +10,7 @@
 import { seedChallenges } from "../data/mockChallenges.js";
 
 export const USE_MOCK = false;
-export const BASE_URL = "http://localhost:5000/api"; // <-- change to your deployed backend's URL
+export const BASE_URL = "https://jansetu-ai-backend-wz07.onrender.com"; // <-- change to your deployed backend's URL
 
 let mockDB = seedChallenges();
 
